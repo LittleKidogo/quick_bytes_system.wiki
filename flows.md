@@ -8,7 +8,7 @@ This is the page the user first sees when they open the application or complete 
 ## Search Flow  
 This is the flow that the application follows when a user goes through a search 
 
-[Search Flow](https://github.com/LittleKidogo/quick_bytes_backend/searchflow)
+[Search Flow](https://github.com/LittleKidogo/quick_bytes_backend/wiki/searchflow)
 
 ## Open Results Flow  
 After a user has been on the landing page if they are proceeding into the website they would choose a category of search for item to proceed whereafter they will see a list of results that they can open up this is that flow 
